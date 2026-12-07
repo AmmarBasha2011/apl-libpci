@@ -1,0 +1,20 @@
+{
+  "name": "libpci",
+  "package": "libpci",
+  "version": "1.0.0",
+  "title": "مكتبة libpci — مكتبة libpci للغة APL للغة APL",
+  "description": "مكتبة libpci للغة APL. كلمات عربية للغة APL تلف حزمة libpci.",
+  "entry": "libpci_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "libpci"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "libpci"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-libpci"
+}
