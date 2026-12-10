@@ -3,7 +3,7 @@
  "package": "libpci",
  "version": "1.0.0",
  "title": "مكتبة libpci للغة APL",
- "description": "مكتبة libpci للغة APL. كلمات عربية للغة APL تلف حزمة libpci.",
+ "description": "قراءة أجهزة PCI في لينكس بأسماء عربية: خصائص الأعلام وإغلاق المكتبة.",
  "entry": "libpci_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
