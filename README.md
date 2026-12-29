@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة libpci للغة APL
 
 مكتبة libpci للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `libpci`.
